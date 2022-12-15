@@ -8,4 +8,8 @@ by Argantiu
 **Development**
 
 - [[How to Fork this?|development]]
-- [[How to commit a Pull request?|pr-commit]]
+- [[How to commit a Pull request?|pr-commit]]  
+ 
+<p align="center">
+<a href="https://github.com/Argantiu/minecraft-manager/wiki/">🇬🇧</
+</p>
