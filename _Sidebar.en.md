@@ -11,5 +11,5 @@ by Argantiu
 - [[How to commit a Pull request?|pr-commit]]  
  
 <p align="center">
-<a href="https://github.com/Argantiu/minecraft-manager/wiki/">🇬🇧</
+<a href="https://github.com/Argantiu/minecraft-manager-wiki-german/wiki/">🇩🇪</
 </p>
