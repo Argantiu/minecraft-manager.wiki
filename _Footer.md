@@ -1,7 +1,7 @@
 <p>
 <a>© 2022 - 2024</a>
 <a href="https://github.com/Argantiu">Argantiu Development</a><br/>
-<a>Danke, das du dich für unseren Manager interessierst</a>
+<a>Thanks, that you're interested in our Manager</a>
 </p>
 <!--
 <p>
