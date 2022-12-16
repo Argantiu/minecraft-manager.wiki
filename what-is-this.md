@@ -12,5 +12,5 @@ What the scripts can do
 <h3 align="center">
 Why you should use it
 </h3>
-If you run a Minecraft server, you probably get issues by manage them or by updating the software manually.
+If you run a Minecraft server, you probably get issues by manage them or by updating the software manually.  
 With these scripts it's probably solved.
