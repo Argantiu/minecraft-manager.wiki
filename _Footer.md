@@ -3,9 +3,10 @@
 <a href="https://github.com/Argantiu">Argantiu Development</a><br/>
 <a>Thanks, that you're interested in our Manager</a>
 </p>
-<!--
 <p>
-<a href="">
-    <img src="" />
+<a href="center">
+    <img src="https://img.shields.io/github/license/Argantiu/minecraft-manager" />
+    <img src="https://img.shields.io/github/contributors/Argantiu/minecraft-manager" />
+    <img src="https://img.shields.io/github/issues-raw/Argantiu/minecraft-manager" />
+    <img src="https://img.shields.io/tokei/lines/github/Argantiu/minecraft-manager?&style=flat&label=Lines%20of%20Code" />
 </p>
--->
