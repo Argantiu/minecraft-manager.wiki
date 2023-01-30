@@ -5,7 +5,7 @@
 Welcome to the WorldSystem wiki!
 </h3>
 <p align="center">
-  <a>You can get here any information for the manage system</a>
+  <a>You can get here any information for the manage system v3.5.0.0</a>
 </p>
   
 <p align="center">
