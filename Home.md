@@ -2,7 +2,7 @@
     <img src="https://crazycloudcraft.de/wp-content/uploads/2021/04/cropped-crazycloudcraft-icon-server.png" width="150" alt="Minecraft server manager">
 </p>
 <h3 align="center">
-Welcome to the WorldSystem wiki!
+Welcome to the Server Manager wiki!
 </h3>
 <p align="center">
   <a>You can get here any information for the manage system v3.5.0.0</a>
