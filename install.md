@@ -8,3 +8,18 @@ Installation
 ```bash
 wget -q -O mcagon && chmod +x mcagon && ./mcagon
 ```  
+
+<h3 align="center">
+Instalation process
+</h3>
+<p align="center">
+    <a>First you will be asked in wich directory your server should be.</a></br>
+    <a>Then you should choose a server software:</a></br>
+</p>
+  
+| Server software | Website | Server Type | 
+|--|--|--|
+| purpur | [purpurmc.org](https://purpurmc.org) | Server |
+| paper | [papermc.io](https://papermc.io) | Server |
+
+
