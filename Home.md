@@ -10,7 +10,7 @@ Welcome to the Server Manager wiki!
   
 <p align="center">
   <a>» </a>
-  <a href="https://github.com/Argantiu/minecraft-manager-wiki-german/wiki/">German Wiki</a>
+  <a href="https://github.com/Argantiu/minecraft-manager-wiki-german/wiki/">German wiki</a>
   <a> «</a>
 </p>
 <p align="center">
