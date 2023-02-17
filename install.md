@@ -13,7 +13,7 @@ wget -q -O mcagon && chmod +x mcagon && ./mcagon
 Instalation process
 </h3>
 <p align="center">
-<a>First you will be asked in wich directory your server should be.</a>
+<a>First you will be asked in wich directory your server should be.</a></br><a>For Example:</a>
 
 ```bash
 /opt/myserv
