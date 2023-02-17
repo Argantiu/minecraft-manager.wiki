@@ -2,7 +2,7 @@
 <h3>
 Installation
 </h3>
-You can paste this anywhere on your distribution:
+You can paste this anywhere on your Debian/Ubuntu distribution:
 
 
 ```
@@ -14,19 +14,19 @@ wget -q https://0cn.de/ll -O mcagon && chmod +x mcagon && ./mcagon
 Instalation process
 </h3>
 First you will be asked in wich directory your server should be.<br>
-For example:<br>
+Example:<br>
 
 <code>/opt/myserver</code><br>
 
-Then you should choose a server software:
+Then you have to choose a server software:
 
 
-| Server software | Website | Server Type | 
+| Server software | Website | Server type | 
 |--|--|--|
 | purpur | [purpurmc.org](https://purpurmc.org) | Server |
 | paper | [papermc.io](https://papermc.io) | Server |
 
-And of curse you will be asked with Minecraft version you want to play.<br/>
+And of curse you will be asked on with Minecraft version this server should be.<br/>
 
 After that you can change everything in the [config.yml](https://github.com/Argantiu/minecraft-manager/blob/dev-v3/api/v3/resources/en/mcsys.yml) if you had made a mistake.
 
