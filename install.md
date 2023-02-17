@@ -16,8 +16,6 @@ Instalation process
 <a>First you will be asked in wich directory your server should be.</a><br><a>For example:</a>
 <div align="center">
 <code>/opt/myserv</code><br>
-or<br>
-<code>/home/mybeautifulserver</code>
 </div>
 </p>
 <p align="center">
