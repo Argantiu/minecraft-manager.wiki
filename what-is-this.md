@@ -10,6 +10,7 @@ What the scripts can do
 - You can configure everything like you want
 - Install all needed things to work
 - Userfriendly use
+---
 <h3>
 Why you should use it
 </h3>
