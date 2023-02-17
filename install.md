@@ -25,6 +25,7 @@ Then you should choose a server software:
 | purpur | [purpurmc.org](https://purpurmc.org) | Server |
 | paper | [papermc.io](https://papermc.io) | Server |
 
+And of curse you will be asked with Minecraft version you want to play.<br/>
 
 After that you can change everything in the [config.yml](https://github.com/Argantiu/minecraft-manager/blob/dev-v3/api/v3/resources/en/mcsys.yml)
 
