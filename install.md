@@ -15,7 +15,7 @@ Instalation process
 First you will be asked in wich directory your server should be.<br>
 For example:<br>
 
-<code>/opt/myserv</code><br>
+<code>/opt/myserver</code><br>
 
 Then you should choose a server software:
 
