@@ -16,11 +16,13 @@ Instalation process
     <a>First you will be asked in wich directory your server should be.</a></br>
     <a>Then you should choose a server software:</a></br>
 </p>
-  
+
+<div align="center">
 | Server software | Website | Server Type | 
 |--|--|--|
 | purpur | [purpurmc.org](https://purpurmc.org) | Server |
 | paper | [papermc.io](https://papermc.io) | Server |
+</div>
 
 <p align="center"></p>
 <table>
