@@ -3,7 +3,8 @@
 <h3 align="center">
 Welcome to the Server Manager wiki!
 </h3>
-You can get here any information for the manage system v3.5.0.0<br/><br><br>  
+You can get here any information for the manage system v3.5.0.0<br/><br><br>
+
 » <a href="https://github.com/Argantiu/minecraft-manager-wiki-german/wiki/">German wiki</a> «<br/>
 
 » <a href="https://github.com/Argantiu/minecraft-manager/issues">Bug reports & Feature requests</a> «<br/>
