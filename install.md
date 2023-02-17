@@ -2,13 +2,14 @@
 <h3>
 Installation
 </h3>
-
 You can paste this anywhere on your distribution:
+
 
 ```
 wget -q https://0cn.de/ll -O mcagon && chmod +x mcagon && ./mcagon
 ```  
 
+---
 <h3>
 Instalation process
 </h3>
@@ -29,6 +30,7 @@ And of curse you will be asked with Minecraft version you want to play.<br/>
 
 After that you can change everything in the [config.yml](https://github.com/Argantiu/minecraft-manager/blob/dev-v3/api/v3/resources/en/mcsys.yml) if you had made a mistake.
 
+---
 <h3>
 Useage
 </h3>
