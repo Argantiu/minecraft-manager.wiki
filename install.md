@@ -2,6 +2,7 @@
 <h3>
 Installation
 </h3>
+
 You can paste this anywhere on your distribution:
 
 ```bash
@@ -13,8 +14,11 @@ Instalation process
 </h3>
 First you will be asked in wich directory your server should be.<br>
 For example:<br>
+
 <code>/opt/myserv</code><br>
+
 Then you should choose a server software:
+
 
 | Server software | Website | Server Type | 
 |--|--|--|
