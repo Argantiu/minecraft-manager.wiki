@@ -1,27 +1,20 @@
-<h3 align="center">
+<div align="center">
+<h3>
 Installation
 </h3>
-<p align="center">
-    <a>You can paste this anywhere on your distribution:</a>
-</p>
+You can paste this anywhere on your distribution:
 
 ```bash
 wget -q -O mcagon && chmod +x mcagon && ./mcagon
 ```  
 
-<h3 align="center">
+<h3>
 Instalation process
 </h3>
-<p align="center">
-<a>First you will be asked in wich directory your server should be.</a><br><a>For example:</a>
-<div align="center">
+First you will be asked in wich directory your server should be.<br>
+For example:<br>
 <code>/opt/myserv</code><br>
-</div>
-</p>
-<p align="center">
-<a>Then you should choose a server software:</a>
-</p>
-<div align="center">
+Then you should choose a server software:
 
 | Server software | Website | Server Type | 
 |--|--|--|
