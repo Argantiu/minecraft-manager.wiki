@@ -13,10 +13,11 @@ wget -q -O mcagon && chmod +x mcagon && ./mcagon
 Instalation process
 </h3>
 <p align="center">
-    <a>First you will be asked in wich directory your server should be.</a></br>
-    <a>Then you should choose a server software:</a></br>
+<a>First you will be asked in wich directory your server should be.</a>
 </p>
-
+<p align="center">
+<a>Then you should choose a server software:</a>
+</p>
 <div align="center">
 
 | Server software | Website | Server Type | 
