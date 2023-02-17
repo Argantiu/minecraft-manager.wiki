@@ -26,7 +26,7 @@ Then you should choose a server software:
 | paper | [papermc.io](https://papermc.io) | Server |
 
 
-After that you can change everything in the config.yml
+After that you can change everything in the [config.yml](https://github.com/Argantiu/minecraft-manager/blob/dev-v3/api/v3/resources/en/mcsys.yml)
 
 <h3>
 Useage
