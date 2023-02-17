@@ -35,5 +35,5 @@ Useage
 You can start, stop or restart the server with the command<br>
 <code>./main.sh <stop|start|restart> </code>
 
-Anything else is just the help page ;)
+Anything else will be just the help page ;)
 </div>
