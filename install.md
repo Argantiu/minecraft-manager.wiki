@@ -25,4 +25,15 @@ Then you should choose a server software:
 | purpur | [purpurmc.org](https://purpurmc.org) | Server |
 | paper | [papermc.io](https://papermc.io) | Server |
 
+
+After that you can change everything in the config.yml
+
+<h3>
+Useage
+</h3>
+
+You can start, stop or restart the server with the command<br>
+<code>./main.sh <argument></code>
+
+Anything else is just the help page ;)
 </div>
