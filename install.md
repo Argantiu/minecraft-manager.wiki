@@ -14,6 +14,12 @@ Instalation process
 </h3>
 <p align="center">
 <a>First you will be asked in wich directory your server should be.</a>
+
+```bash
+/opt/myserv
+/home/mybeautifulserver
+```
+
 </p>
 <p align="center">
 <a>Then you should choose a server software:</a>
