@@ -2,6 +2,7 @@
 <h3>
 What the scripts can do
 </h3>
+Here you can view every feature detail 😄 
 
 ---
 <h4>
@@ -13,7 +14,7 @@ You can set your own ram that the minecraft server should use
 <h4>
 Backups
 </h4>
-Create lightwight backups and save them with date
+Create lightweight backups and save them with date
 
 ---
 <h4>
@@ -35,6 +36,6 @@ You can configure everything like you want
 
 ---
 <h4>
-Dependencys
+Dependencies
 </h4>
 Installs all needed things to work right
