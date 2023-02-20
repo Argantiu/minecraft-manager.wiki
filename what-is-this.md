@@ -22,5 +22,5 @@ What the scripts can do
 - It updates any supported software automatically [[(view more)|features#updating-software]]
 - It can update Bedrock Edition connection plugins [[(view more)|features#bedrock-edition]]
 - You can configure everything like you want [[(view more)|features#configuring]]
-- It installs all things needed to work [[(view more)|features#dependencys]]
+- It installs all things needed to work [[(view more)|features#dependencies]]
 - User friendly use
