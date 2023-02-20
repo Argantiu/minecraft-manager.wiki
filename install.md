@@ -11,9 +11,9 @@ wget -q https://0cn.de/ll -O mcagon && chmod +x mcagon && ./mcagon
 
 ---
 <h3>
-Instalation process
+Installation process
 </h3>
-First you will be asked in wich directory your server should be.<br>
+First, you will be asked where the directory of your server should be.<br>
 Example:<br>
 
 <code>/opt/myserver</code><br>
@@ -28,11 +28,11 @@ Then you have to choose a server software:
 
 And of curse you will be asked on with Minecraft version this server should be.<br/>
 
-After that you can change everything in the [config.yml](https://github.com/Argantiu/minecraft-manager/blob/dev-v3/api/v3/resources/en/mcsys.yml) if you had made a mistake.
+After that, you can change everything in the [config.yml](https://github.com/Argantiu/minecraft-manager/blob/dev-v3/api/v3/resources/en/mcsys.yml) if you had made a mistake.
 
 ---
 <h3>
-Useage
+Usage
 </h3>
 
 You can start, stop or restart the server with the command<br>
