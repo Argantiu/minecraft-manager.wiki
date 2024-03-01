@@ -6,5 +6,5 @@ Thanks, that you're interested in our server manager
     <img src="https://img.shields.io/github/license/Argantiu/minecraft-manager" />
     <img src="https://img.shields.io/github/contributors/Argantiu/minecraft-manager" />
     <img src="https://img.shields.io/github/issues-raw/Argantiu/minecraft-manager" />
-    <img src="https://img.shields.io/github/repo-size/Argantiu/WorldSystem-Updated" />
+    <img src="https://img.shields.io/github/repo-size/Argantiu/minecraft-manager" />
 </p>
